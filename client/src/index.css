@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #E0F2FE;
+  --color-primary-100: #BAE6FD;
+  --color-primary-200: #7DD3FC;
+  --color-primary-300: #38BDF8;
+  --color-primary-400: #0EA5E9;
+  --color-primary-500: #0284C7;
+  --color-primary-600: #0369A1;
+  --color-primary-700: #075985;
+  --color-primary-800: #0C4A6E;
+  --color-primary-900: #0A3A5C;
+  --color-dark-50: #F9FAFB;
+  --color-dark-100: #F3F4F6;
+  --color-dark-200: #E5E7EB;
+  --color-dark-300: #D1D5DB;
+  --color-dark-400: #9CA3AF;
+  --color-dark-500: #6B7280;
+  --color-dark-600: #4B5563;
+  --color-dark-700: #374151;
+  --color-dark-800: #1F2937;
+  --color-dark-900: #111827;
+  --color-dark-950: #030712;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-dark-900 antialiased;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-300 hover:bg-primary-400 text-white font-semibold py-2.5 px-6 rounded-xl transition-all duration-200 shadow-lg shadow-primary-300/25 hover:shadow-primary-400/30;
+  }
+  .btn-secondary {
+    @apply bg-dark-900 hover:bg-dark-800 text-white font-semibold py-2.5 px-6 rounded-xl transition-all duration-200;
+  }
+  .btn-outline {
+    @apply border-2 border-dark-200 hover:border-primary-300 hover:text-primary-400 font-semibold py-2.5 px-6 rounded-xl transition-all duration-200;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-dark-100 shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-dark-200 focus:border-primary-300 focus:ring-2 focus:ring-primary-100 outline-none transition-all duration-200 bg-white;
+  }
+}
